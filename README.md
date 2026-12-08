@@ -12,8 +12,15 @@ Two narrative presets for interactive fiction and roleplay in Tavo. They share a
 [![License: MIT](https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square)](LICENSE)
 
 ### 下载正式版 · Download
+请前往 [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases)，下载正式附件 **1.1.0.zip**。解压后会看到两份中文预设：
 
-**[直接下载 1.1.0.zip（内含两份中文预设）](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/download/v1.1.0/1.1.0.zip)**
+- 伊薇娅·织语_1.1.0.json
+- 伊芙琳·织境_1.1.0.json
+
+也可以按需下载  **1.1.0_LessRestrictedVersion.zip**，这是一个更少限制的版本，仅限于 伊芙琳·织境
+
+建议先备份现有预设，再在 Tavo 中导入需要的 JSON，并用自己常用的模型、人物卡和世界书测试。仓库中的 JSON 文件也可供查看源码和自行修改。
+
 
 </div>
 
@@ -134,6 +141,8 @@ Aozora · Tavo Novel Presets 是一组为 Tavo 互动小说体验设计的社区
 
 - 伊薇娅·织语_1.1.0.json
 - 伊芙琳·织境_1.1.0.json
+
+也可以按需下载  **1.1.0_LessRestrictedVersion.zip**，这是一个更少限制的版本，仅限于 伊芙琳·织境
 
 建议先备份现有预设，再在 Tavo 中导入需要的 JSON，并用自己常用的模型、人物卡和世界书测试。仓库中的 JSON 文件也可供查看源码和自行修改。
 

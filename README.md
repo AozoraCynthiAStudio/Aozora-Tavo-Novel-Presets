@@ -17,6 +17,8 @@ Two narrative presets for interactive fiction and roleplay in Tavo. They share a
 - 伊薇娅·织语_1.1.1.json
 - 伊芙琳·织境_1.1.1.json
 
+> **可选版本 · 伊芙琳·织境低限制版（Less Restricted）** 提供更强的 NSFW 叙事规则，作为独立附件发布，更新进度可能与标准版不同。请前往 [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases) 查看最新可用版本及各次发布的附件。
+
 建议先备份现有预设，再在 Tavo 中导入需要的 JSON，并用自己常用的模型、人物卡和世界书测试。仓库中的 JSON 文件也可供查看源码和自行修改。
 
 
@@ -140,6 +142,8 @@ Aozora · Tavo Novel Presets 是一组为 Tavo 互动小说体验设计的社区
 - 伊薇娅·织语_1.1.1.json
 - 伊芙琳·织境_1.1.1.json
 
+> **可选版本 · 伊芙琳·织境低限制版（Less Restricted）** 提供更强的 NSFW 叙事规则，作为独立附件发布，更新进度可能与标准版不同。请前往 [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases) 查看最新可用版本及各次发布的附件。
+
 建议先备份现有预设，再在 Tavo 中导入需要的 JSON，并用自己常用的模型、人物卡和世界书测试。仓库中的 JSON 文件也可供查看源码和自行修改。
 
 ## 兼容性与反馈
@@ -179,3 +183,5 @@ Aozora · Tavo Novel Presets offers two related presets for novel-style roleplay
 The presets share the same core writing goals and may produce very similar results. Neither is universally better, and neither guarantees compatibility with every model or provider.
 
 Download **[1.1.1.zip](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/download/v1.1.1/1.1.1.zip)** from GitHub Releases. It contains both Chinese-named JSON presets. The project is MIT-licensed and community-maintained, not an official Tavo project.
+
+> **Optional Less Restricted edition of 伊芙琳·织境** offers stronger NSFW writing guidance. It is released separately and may follow a different update schedule. Check the assets on [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases) for the latest available version.

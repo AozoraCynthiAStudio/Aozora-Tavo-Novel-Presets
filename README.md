@@ -1,6 +1,10 @@
-![青空预设库 · Aozora Tavo Novel Presets · 互动小说与角色扮演](assets/aozora.png)
+![鲸歌·大肥鱼 · DeepSeek 特化版](assets/whalesong-banner.png)
 
 <div align="center">
+
+**「你们这群用户想看什么，我还能不知道吗？」**
+
+<sub>—— 大肥鱼 🐋</sub>
 
 **[🐋 鲸歌 v1.0.0 发布页](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.0)**　·　[选择预设](#选择预设)　·　[导入指南](#下载与使用)　·　[更新日志](CHANGELOG.md)　·　[English](#english)
 

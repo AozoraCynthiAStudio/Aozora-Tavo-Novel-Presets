@@ -16,9 +16,41 @@
 
 我希望她能好好讲故事，也能写好常规成人亲密场景（NSFW）。日常戏里，人物能在一句家常话里听出彼此的心思。到了亲密时刻，两个人依然有自己的说话方式，前面建立的感情和默契也能接得上。
 
-- **接住玩家的文字。** 将简写的动作、对白和心声润色成小说正文，保留原意与先后顺序。优先按玩家指定的人称写，已有稳定视角时尽量延续。
-- **让角色有自己的生活。** 一句承诺、一次误会、上回没说完的话，都可能影响人物今天怎么做。人物的反应从眼前的动机和底线出发。预设还会提示模型回看最近三轮，减少重复的动作、起句和口头禅。
-- **把篇幅留给眼前的戏。** 简单过场利落带过，重要互动耐心展开。日常剧情不刻意往成人内容上引，也不急着在一轮回复里写完整场戏。
+### 怎么切换人称？
+
+想换视角时，在消息里直接写 **「本轮改用第一人称，以我的视角继续。」** 这句属于戏外指令。假如前文一直用第三人称，只把下一条动作写成「我推开门」，预设仍优先沿用原视角。
+
+鲸歌要求同一轮正文保持统一人称，按以下顺序选择。
+
+| 优先级 | 当前情况 | 正文怎么写 |
+| --- | --- | --- |
+| 1 | 本轮明确指定人称 | 按你的要求切换 |
+| 2 | 本轮没指定，角色卡、世界书或历史正文已确定视角 | 沿用已有视角 |
+| 3 | 前两项都没有 | 跟随本轮叙述口吻。「我推开门」用第一人称，「林夏推开门」用第三人称限知视角 |
+
+第二人称「你」用于玩家明确要求、输入或前文已采用第二人称的情况。人物对白里的「我」和「你」可以照常使用，切换人称时请直接说明对**正文**的要求。
+
+### 鲸歌怎样接戏？
+
+- **润色，也能保留原话。** 动作、对白、心理、条件和否定都保留原意与先后。带引号的台词默认也会润色。想原样说出一句话，可以写「这句台词请逐字保留」。猜测仍是猜测，没说出口的心声不会自动变成旁人已知的事实。
+- **人物有自己的打算。** 角色按各自的动机、底线和关系阶段回应。预设让模型回看最近三轮，避开重复的起句和动作。标志性反应连续出现两次后，第三次要求换一种表达。
+- **过场简写，关键处展开。** 玩家直接跳时换景，正文从新场景接起。仅交代过渡时，用一两句带过。日常戏重在潜台词和生活细节，成年亲密戏集中写眼前这段互动，把后续重要选择留给玩家。
+
+<details>
+<summary>展开查看设定优先级、记忆与续写规则</summary>
+
+| 情况 | 预设给模型的指引 |
+| --- | --- |
+| 多份要求同时出现 | 本轮明确指令优先，其次是角色卡、世界书与对话示例，再看已发生的剧情，最后采用通用写法。玩家只写「尝试」时，结果还取决于人物能力、现场条件和对方反应。 |
+| 关系与知情范围 | 沿用既有称呼、承诺、信任与隔阂。按设定的数值含义、路线和触发条件改变关系。人物只能依据亲历、见闻或合理推断行事。 |
+| 旧摘要和当前剧情不同 | 用最近已成立的变化更新当前状态。只能使用传入的记忆，已解决的事不反复重演。 |
+| 人物移动或换装 | 延续位置、朝向、衣着、伤势和疲劳，交代物品去向与动作支撑。新消息和突发事件应有前因。 |
+| 开场、截断与代写 | 有历史就接着当前场景写，截断续写从断点接上。代写只写玩家一方，群聊提示指定下一条只演当前角色。 |
+| 正文格式 | 正文放在 `<bubble>` 与 `</bubble>` 之间，以现场动作或感受收尾，不预告下文或询问是否继续。 |
+
+这些是写给模型的提示。实际执行取决于模型、角色卡、上下文以及客户端传入的内容。
+
+</details>
 
 > [!NOTE]
 > **成人内容说明**　鲸歌含 NSFW 写作指导，仅供成年人用于成年虚构角色之间的自愿互动。预设专注于叙事质量，不以绕过模型或服务平台的内容限制为目标。
@@ -154,6 +186,10 @@ This is my personal collection of Chinese-language presets for interactive ficti
 - **[Whalesong · Big Fat Fish 1.0.0](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.0)** is the first preset in my DeepSeek-specific series. I tuned it using **DeepSeek-V4.1-Flash-1214**. It aims to tell a good story in everyday scenes and carry the same character voices and relationship history into adult intimacy (NSFW). It asks the model to keep a consistent point of view, ground reactions in each character’s motives and check the last three replies for repetitive phrasing and gestures.
 - **[Iveya Zhiyu 1.1.1](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1)** uses a compact structure without a separate narrator persona.
 - **[Eveline Zhijing 1.1.1](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1)** uses a behind-the-scenes chronicler to follow character relationships and long-running storylines.
+
+**Choosing a point of view.** Ask explicitly to switch, for example “Continue in first person from my perspective.” Otherwise the preset keeps the viewpoint established by the card, lorebook or story. If none is established, it follows your narration. “I” selects first person and a character name or “he/she” selects third-person limited. Second person is used when requested or already present in the input or narrative.
+
+**Continuity and pacing.** Quoted dialogue may be polished unless you ask to keep it verbatim. Private thoughts stay private. Relationship changes follow the card’s conditions, and the most recent established facts take precedence over older summaries. The preset tracks positions and belongings within the supplied context, keeps transitions short and asks the model to resume interrupted replies where they stopped.
 
 Whalesong includes adult writing guidance intended for adults writing about consenting adult fictional characters. It does not aim to bypass model or provider restrictions. Results vary by model, provider and context.
 

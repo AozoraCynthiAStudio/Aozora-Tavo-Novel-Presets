@@ -1,49 +1,44 @@
+![青空预设库 · Aozora Tavo Novel Presets · 互动小说与角色扮演](assets/aozora.png)
+
 <div align="center">
 
-# Aozora · Tavo Novel Presets
-
-**双生小说式描写预设 · Two Novel-Style Writing Presets for Tavo**
-
-面向 Tavo 互动小说与角色扮演的两种叙事预设。它们共享小说式描写、剧情连续性与场景表现的目标，但在提示词结构和叙事身份上采用不同路线。
-
-Two narrative presets for interactive fiction and roleplay in Tavo. They share a novel-style writing foundation, with different approaches to prompt structure and narrative identity.
-
-[![Version](https://img.shields.io/badge/version-1.1.1-5277C3?style=flat-square)](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1)
-[![License: MIT](https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square)](LICENSE)
-
-### 下载正式版 · Download
-请前往 [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases)，下载正式附件 **1.1.1.zip**。解压后会看到两份中文预设：
-
-- 伊薇娅·织语_1.1.1.json
-- 伊芙琳·织境_1.1.1.json
-
-> **可选版本 · 伊芙琳·织境低限制版（Less Restricted）** 提供更强的 NSFW 叙事规则，作为独立附件发布，更新进度可能与标准版不同。请前往 [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases) 查看最新可用版本及各次发布的附件。
-
-建议先备份现有预设，再在 Tavo 中导入需要的 JSON，并用自己常用的模型、人物卡和世界书测试。仓库中的 JSON 文件也可供查看源码和自行修改。
-
+**[🐋 下载鲸歌 v1.0.0](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.0)**　·　[选择预设](#选择预设)　·　[导入指南](#下载与使用)　·　[更新日志](CHANGELOG.md)　·　[English](#english)
 
 </div>
 
----
+这里是**青空的个人预设库**。我把自己在 Tavo 里写互动小说、玩角色扮演时用的预设收在这里。各系列独立更新，版本号互不影响。
 
-## 中文
+## 🐋 鲸歌·大肥鱼　v1.0.0
 
-## 项目定位与共同理念
+**DeepSeek 特化版**　·　调校基准 **DeepSeek-V4.1-Flash-1214**　·　[首发说明与附件 ↗](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.0)
 
-Aozora · Tavo Novel Presets 是一组为 Tavo 互动小说体验设计的社区预设。我们关注的不只是“角色下一句说什么”，也包括玩家本轮提供的言行如何进入小说正文、人物如何通过动作与细节呈现，以及剧情如何在尊重玩家意图的前提下自然延续。
+鲸歌是我专门为 DeepSeek 调校的系列。「大肥鱼」是系列首作，也是一位爱逛论坛和小说站的鲸鱼女仆写手。她平时留在幕后，把舞台让给故事里的人。
 
-两份预设共享以下写作方向：
+我希望她能好好讲故事，也能写好常规成人亲密场景（NSFW）。日常戏里，人物能在一句家常话里听出彼此的心思。到了亲密时刻，两个人依然有自己的说话方式，前面建立的感情和默契也能接得上。
 
-- **让玩家输入真正进入小说。** 将玩家本轮提供的戏内对白、动作和已确定的剧情事实自然写进正文开头，再接续其他角色的回应，而不是只让 NPC 听见或复述玩家的话。
-- **把历史当作已经发生的故事。** 前文用于理解当前状态，不是每轮都要重写的素材。尽量避免无必要的剧情回顾、重复互动和已经发生过的情节重演。
-- **让场景有层次和画面感。** 对话之外，适时描写人物位置、身体动作、眼神、表情、声音、停顿、空间关系与环境细节，让它们服务于人物和当下情境。
-- **让人物与世界保持逻辑。** 角色依据自己的性格、经历和知情范围行动；世界可以自然运转，但不能为了显得主动就覆盖玩家已经确定的剧情方向。
-- **让篇幅服从场景。** 重要互动可以充分展开，日常场景也可以轻松、安静或简短。不设固定最低字数，不为了显得文学化而灌水，也不要求每轮都发生重大变化。
-- **保留玩家的创作空间。** 预设帮助故事更自然地写出来，但不应替玩家决定尚未给出的重大行动、感受或选择。
+- **接住玩家的文字。** 将简写的动作、对白和心声润色成小说正文，保留原意与先后顺序。优先按玩家指定的人称写，已有稳定视角时尽量延续。
+- **让角色有自己的生活。** 一句承诺、一次误会、上回没说完的话，都可能影响人物今天怎么做。人物的反应从眼前的动机和底线出发。预设还会提示模型回看最近三轮，减少重复的动作、起句和口头禅。
+- **把篇幅留给眼前的戏。** 简单过场利落带过，重要互动耐心展开。日常剧情不刻意往成人内容上引，也不急着在一轮回复里写完整场戏。
 
-这些是写作风格与叙事组织方面的指导，不是模型升级、采样参数调整或 Tavo 引擎修改。实际表现会受到模型、API 服务、人物卡、世界书、上下文长度和生成设置影响。
+> [!NOTE]
+> **成人内容说明**　鲸歌含 NSFW 写作指导，仅供成年人用于成年虚构角色之间的自愿互动。预设专注于叙事质量，不以绕过模型或服务平台的内容限制为目标。
 
-## 两份预设的共同点与区别
+## 选择预设
+
+| 系列与版本 | 适合谁 | 预设文件 |
+| --- | --- | --- |
+| **鲸歌 · 1.0.0** | 使用 DeepSeek，喜欢通俗小说的节奏、自然的对白和有生活气的人物 | [鲸歌·大肥鱼 · DeepSeek 特化版](presets/鲸歌·大肥鱼_1.0.0_DeepSeek特化版.json) |
+| **织语 · 1.1.1** | 喜欢简洁、中性的写作指导，希望不额外引入叙事人格 | [伊薇娅·织语](presets/伊薇娅·织语_1.1.1.json) |
+| **织境 · 1.1.1** | 喜欢由「活着的编年者」在幕后衔接人物关系与长线剧情 | [伊芙琳·织境](presets/伊芙琳·织境_1.1.1.json) |
+
+## 织语与织境
+
+伊芙琳·织境是我最初的自用预设，后来为了适应不便加入独立叙事人格的使用环境，又整理了伊薇娅·织语。两者都重视小说式接续、剧情连续性和玩家自主权。选择时，主要看你喜欢哪种叙述方式。
+
+<details>
+<summary>展开查看织语与织境的详细对比和设计理念</summary>
+
+### 两份预设的共同点与区别
 
 | 对比项 | 伊薇娅·织语 | 伊芙琳·织境 |
 |---|---|---|
@@ -61,19 +56,19 @@ Aozora · Tavo Novel Presets 是一组为 Tavo 互动小说体验设计的社区
 
 ---
 
-## 伊薇娅·织语
+### 伊薇娅·织语
 
-### 一句话定位
+#### 一句话定位
 
 **不额外设立独立叙事人格，以相对简洁、中性的提示词结构，专注于小说正文、剧情连续性与场景表现。**
 
-### 为什么会有伊薇娅？
+#### 为什么会有伊薇娅？
 
 最初我们先制作的是供自己使用的伊芙琳。后来，为了适应要求预设不带额外人格或身份设定的中转站，我们保留共同的小说式写作目标，整理出结构更中性的伊薇娅。
 
 因此，伊薇娅不是因为写作能力较弱而产生的“低配版”，也不是把伊芙琳的所有规则机械删掉后得到的版本。她的定位是：不增加独立叙事人格，尽量用常规、简洁的提示词结构完成相同方向的写作指导。
 
-### 它主要关注什么？
+#### 它主要关注什么？
 
 - 把玩家本轮的戏内对白和动作自然融入正文开头，允许润色表达，但不改变原本意图、顺序与结果。
 - 让前文作为当前剧情的历史依据，减少重复叙述和无必要的回顾。
@@ -81,7 +76,7 @@ Aozora · Tavo Novel Presets 是一组为 Tavo 互动小说体验设计的社区
 - 让人物关系与世界反馈基于已经发生的事情自然变化，不强迫每轮推进重大事件。
 - 尊重玩家已经指定的剧情方向，不擅自替玩家决定行动或感受。
 
-### 适用场景
+#### 适用场景
 
 - 希望聊天记录读起来更像连续的小说，而不是一问一答的对话。
 - 希望改善动作、情绪和场景细节，但不想每轮都被强制扩写。
@@ -92,13 +87,13 @@ Aozora · Tavo Novel Presets 是一组为 Tavo 互动小说体验设计的社区
 
 ---
 
-## 伊芙琳·织境
+### 伊芙琳·织境
 
-### 一句话定位
+#### 一句话定位
 
 **拥有高位叙事身份的“活着的编年者”：她见证、记录、理解并展开故事，让人物、情绪与世界在既有事实的基础上继续流动。**
 
-### 她是谁？
+#### 她是谁？
 
 伊芙琳是我们最初为自己设计的版本。她不只是机械执行写作指令的后台工具，而是被赋予明确叙事身份的存在：站在故事整体的视角，理解人物经历、关系变化、未解决的事件和世界状态，再将这些信息组织成连贯的后续故事。
 
@@ -106,7 +101,7 @@ Aozora · Tavo Novel Presets 是一组为 Tavo 互动小说体验设计的社区
 
 伊芙琳也不需要每轮向读者介绍自己。除非玩家明确选择与她本人互动，她默认在幕后工作，不闯入剧情、不抢走角色的位置，也不反复展示后台规则。她的身份应通过稳定的故事理解、准确的关系把握、合适的描写节奏和自然的世界反馈体现出来。
 
-### 她的设计理念
+#### 她的设计理念
 
 伊芙琳的核心气质是成熟、温和、敏锐、有审美，也有自己的判断。
 
@@ -117,13 +112,13 @@ Aozora · Tavo Novel Presets 是一组为 Tavo 互动小说体验设计的社区
 
 简单来说：**理性负责不跑偏，情感负责让故事有温度。**
 
-### 关于成年亲密叙事指导
+#### 关于成年亲密叙事指导
 
 伊芙琳还包含面向**明确成年人的虚构角色**的亲密叙事指导，重点是让关系与互动保持自然连续，而不是因进入亲密阶段就突然重置人物关系、切换成无关的说明口吻，或机械地重复同一种表达。
 
 这些指导用于改善叙事方式，不是突破模型或 API 服务限制的技术模块，也不保证特定内容一定会被生成。模型和服务平台的规则仍然适用。
 
-### 适用场景
+#### 适用场景
 
 - 希望使用具有明确叙事身份的版本，而不只是常规写作指令。
 - 重视长线互动中人物经历、关系变化与事件后果的延续。
@@ -133,55 +128,32 @@ Aozora · Tavo Novel Presets 是一组为 Tavo 互动小说体验设计的社区
 
 伊芙琳是我们的原始设计路线；伊薇娅则是为了适应不同使用环境而整理出的中性路线。两者的差异首先在叙事身份与结构选择，而不是谁一定能生成更好的文字。
 
----
+</details>
 
-## 下载、安装与修改
+## 下载与使用
 
-普通玩家请前往 [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases)，下载正式附件 **1.1.1.zip**。解压后会看到两份中文预设：
+1. **鲸歌**请在[鲸歌发布页](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.0)的 **Assets** 中下载 JSON 文件。**织语与织境**也可以一起下载 [1.1.1.zip](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/download/v1.1.1/1.1.1.zip)，解压后选择所需的 JSON。
+2. 先备份现有预设，再在 Tavo 中导入选好的 JSON。建议用熟悉的角色卡、世界书和一段已有剧情试用。
+3. 在 [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases) 查看各次发布的附件。**伊芙琳·织境低限制版（Less Restricted）** 单独提供，更新进度可能与标准版不同。
 
-- 伊薇娅·织语_1.1.1.json
-- 伊芙琳·织境_1.1.1.json
+## 反馈与许可
 
-> **可选版本 · 伊芙琳·织境低限制版（Less Restricted）** 提供更强的 NSFW 叙事规则，作为独立附件发布，更新进度可能与标准版不同。请前往 [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases) 查看最新可用版本及各次发布的附件。
+模型版本、API 服务、角色卡、世界书、聊天历史和生成设置都会影响表现。[提交反馈](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/issues)时请注明预设名称、版本和模型，附上去除隐私信息的简短输入、实际表现和预期效果。
 
-建议先备份现有预设，再在 Tavo 中导入需要的 JSON，并用自己常用的模型、人物卡和世界书测试。仓库中的 JSON 文件也可供查看源码和自行修改。
-
-## 兼容性与反馈
-
-- 实际表现会受到模型、API 服务、人物卡、世界书、聊天历史长度和生成设置影响。
-- 两份预设都不保证固定字数、第一人称叙述或跨模型完全一致的表现。
-- 伊薇娅以中性和通用结构为设计目标，但不代表已经验证兼容所有中转站或 API。
-- 伊芙琳包含更明确的叙事身份与分层规则，不代表它必然写得更好。
-- 欢迎提交可复现的问题与使用反馈。社区反馈会作为后续迭代的参考，但不代表每项建议都会合并。
-
-本项目为独立社区项目，不是 Tavo 或任何模型服务商的官方项目，也不代表其官方背书。
-
-## 最新更新
-
-**v1.1.1 · 2026-12-15** 两份预设更新了人物对白、场景细节和减少重复的写作建议。织语保留经典结构，织境加入编年纪念馆设定并调整成年亲密场景的接续。详见 [更新日志](CHANGELOG.md)。
-
-## 版本与许可证
-
-当前预设版本：**1.1.1**。
-
-本项目使用 **MIT License**，详情见 [LICENSE](LICENSE)。你可以按许可证条款使用、修改和再发布；分享修改版时，请保留适用的版权和许可证声明。
+这是个人维护的社区项目，与 Tavo 和模型服务商没有官方关联。使用、修改或再发布请遵循 [MIT 许可证](LICENSE)，保留适用的版权及许可声明。
 
 ---
 
 ## English
 
-Aozora · Tavo Novel Presets offers two related presets for novel-style roleplay in Tavo. Both aim to integrate the player's latest in-story input into prose, maintain continuity, and build scenes through relevant actions, emotions, and environmental details.
+This is my personal collection of Chinese-language presets for interactive fiction and roleplay in Tavo. Each series has its own version history.
 
-| | Iveya Zhiyu | Eveline Zhijing |
-|---|---|---|
-| Origin | Created later for environments that prefer no additional persona identity | The original personal preset |
-| Narrative identity | No separate narrative persona | Eveline, the “living chronicler,” with a distinct backstage narrative identity |
-| Structure | More compact and neutral | More layered, with a clearer narrative identity |
-| Additional focus | General novel-style writing guidance | Includes intimacy-writing guidance for clearly adult fictional characters |
-| Best suited for | Users who prefer a neutral structure without an additional persona | Users who want the original narrative identity and additional intimacy guidance |
+- **[Whalesong · Big Fat Fish 1.0.0](presets/鲸歌·大肥鱼_1.0.0_DeepSeek特化版.json)** is the first preset in my DeepSeek-specific series. I tuned it using **DeepSeek-V4.1-Flash-1214**. It aims to tell a good story in everyday scenes and carry the same character voices and relationship history into adult intimacy (NSFW). It asks the model to keep a consistent point of view, ground reactions in each character’s motives and check the last three replies for repetitive phrasing and gestures.
+- **[Iveya Zhiyu 1.1.1](presets/伊薇娅·织语_1.1.1.json)** uses a compact structure without a separate narrator persona.
+- **[Eveline Zhijing 1.1.1](presets/伊芙琳·织境_1.1.1.json)** uses a behind-the-scenes chronicler to follow character relationships and long-running storylines.
 
-The presets share the same core writing goals and may produce very similar results. Neither is universally better, and neither guarantees compatibility with every model or provider.
+Whalesong includes adult writing guidance intended for adults writing about consenting adult fictional characters. It does not aim to bypass model or provider restrictions. Results vary by model, provider and context.
 
-Download **[1.1.1.zip](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/download/v1.1.1/1.1.1.zip)** from GitHub Releases. It contains both Chinese-named JSON presets. The project is MIT-licensed and community-maintained, not an official Tavo project.
+[Download Whalesong v1.0.0](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.0) or use the raw JSON links above, back up your current settings and import the file into Tavo. [1.1.1.zip](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/download/v1.1.1/1.1.1.zip) contains both Iveya and Eveline. The optional **Less Restricted** edition of Eveline is distributed separately through [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases) and may follow a different update schedule.
 
-> **Optional Less Restricted edition of 伊芙琳·织境** offers stronger NSFW writing guidance. It is released separately and may follow a different update schedule. Check the assets on [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases) for the latest available version.
+This independent community project is distributed under the [MIT License](LICENSE).

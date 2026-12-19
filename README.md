@@ -6,15 +6,15 @@
 
 <sub>—— 大肥鱼 🐋</sub>
 
-**[🐋 鲸歌 v1.0.0 发布页](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.0)**　·　[选择预设](#选择预设)　·　[导入指南](#下载与使用)　·　[更新日志](CHANGELOG.md)　·　[English](#english)
+**[🐋 鲸歌 v1.0.2 发布页](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2)**　·　[选择预设](#选择预设)　·　[导入指南](#下载与使用)　·　[更新日志](CHANGELOG.md)　·　[English](#english)
 
 </div>
 
 这里是**青空的个人预设库**。我把自己在 Tavo 里写互动小说、玩角色扮演时用的预设收在这里。各系列独立更新，版本号互不影响。
 
-## 🐋 鲸歌·大肥鱼　v1.0.0
+## 🐋 鲸歌·大肥鱼　v1.0.2
 
-**DeepSeek 特化版**　·　调校基准 **DeepSeek-V4.1-Flash-1214**　·　[前往 Release ↗](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.0)
+**DeepSeek 特化版**　·　调校基准 **DeepSeek-V4.1-Flash-1214**　·　[前往 Release ↗](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2)
 
 鲸歌是我专门为 DeepSeek 调校的系列。「大肥鱼」是系列首作，也是一位爱逛论坛和小说站的鲸鱼女仆写手。她平时留在幕后，把舞台让给故事里的人。
 
@@ -36,7 +36,7 @@
 
 ### 鲸歌怎样接戏？
 
-- **润色，也能保留原话。** 动作、对白、心理、条件和否定都保留原意与先后。带引号的台词默认也会润色。想原样说出一句话，可以写「这句台词请逐字保留」。猜测仍是猜测，没说出口的心声不会自动变成旁人已知的事实。
+- **先润色，再接戏。** 把玩家这轮给出的对白、动作和心理完整写进正文，保留原意、先后、条件和否定，再从最后一个剧情点接下去。带引号的台词默认也会润色。想原样说出一句话，可以写「这句台词请逐字保留」。猜测仍是猜测，没说出口的心声不会自动变成旁人已知的事实。
 - **人物有自己的打算。** 角色按各自的动机、底线和关系阶段回应。预设让模型回看最近三轮，避开重复的起句和动作。标志性反应连续出现两次后，第三次要求换一种表达。
 - **过场简写，关键处展开。** 玩家直接跳时换景，正文从新场景接起。仅交代过渡时，用一两句带过。日常戏重在潜台词和生活细节，成年亲密戏集中写眼前这段互动，把后续重要选择留给玩家。
 
@@ -63,7 +63,7 @@
 
 | 系列与版本 | 适合谁 | 发布页 |
 | --- | --- | --- |
-| **鲸歌 · 1.0.0** | 使用 DeepSeek，喜欢通俗小说的节奏、自然的对白和有生活气的人物 | [鲸歌·大肥鱼 · DeepSeek 特化版](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.0) |
+| **鲸歌 · 1.0.2** | 使用 DeepSeek，喜欢通俗小说的节奏、自然的对白和有生活气的人物 | [鲸歌·大肥鱼 · DeepSeek 特化版](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2) |
 | **织语 · 1.1.1** | 喜欢简洁、中性的写作指导，希望不额外引入叙事人格 | [伊薇娅·织语](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1) |
 | **织境 · 1.1.1** | 喜欢由「活着的编年者」在幕后衔接人物关系与长线剧情 | [伊芙琳·织境](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1) |
 
@@ -169,7 +169,7 @@
 ## 下载与使用
 
 1. 打开对应的发布页，在页面下方的 **Assets** 里下载一个文件即可。
-   - [鲸歌·大肥鱼 v1.0.0](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.0) 请选择 `Whalesong-Big-Fat-Fish_1.0.0.zip`。
+   - [鲸歌·大肥鱼 v1.0.2](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2) 请选择 `Whalesong-Big-Fat-Fish_1.0.2.zip`。
    - [织语与织境 v1.1.1](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1) 请选择 `1.1.1.zip`，内含两个预设。
 2. 跳过 GitHub 自动生成的 **Source code** 源码包。解压下载的 ZIP，备份已有预设，再把需要的中文 JSON 文件导入 Tavo。
 
@@ -187,7 +187,7 @@
 
 This is my personal collection of Chinese-language presets for interactive fiction and roleplay in Tavo. Each series has its own version history.
 
-- **[Whalesong · Big Fat Fish 1.0.0](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.0)** is the first preset in my DeepSeek-specific series. I tuned it using **DeepSeek-V4.1-Flash-1214**. It aims to tell a good story in everyday scenes and carry the same character voices and relationship history into adult intimacy (NSFW). It asks the model to keep a consistent point of view, ground reactions in each character’s motives and check the last three replies for repetitive phrasing and gestures.
+- **[Whalesong · Big Fat Fish 1.0.2](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2)** is the first preset in my DeepSeek-specific series. I tuned it using **DeepSeek-V4.1-Flash-1214**. It aims to tell a good story in everyday scenes and carry the same character voices and relationship history into adult intimacy (NSFW). It asks the model to keep a consistent point of view, ground reactions in each character’s motives and check the last three replies for repetitive phrasing and gestures.
 - **[Iveya Zhiyu 1.1.1](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1)** uses a compact structure without a separate narrator persona.
 - **[Eveline Zhijing 1.1.1](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1)** uses a behind-the-scenes chronicler to follow character relationships and long-running storylines.
 
@@ -197,6 +197,6 @@ This is my personal collection of Chinese-language presets for interactive ficti
 
 Whalesong includes adult writing guidance intended for adults writing about consenting adult fictional characters. It does not aim to bypass model or provider restrictions. Results vary by model, provider and context.
 
-Open the [Whalesong v1.0.0 release](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.0) and select `Whalesong-Big-Fat-Fish_1.0.0.zip` under **Assets**. For Iveya and Eveline, select `1.1.1.zip` on the [v1.1.1 release page](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1). Skip the **Source code** archives. Extract the ZIP, back up your presets and import the Chinese-named JSON into Tavo. The optional Less Restricted edition of Eveline is listed separately in [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases).
+Open the [Whalesong v1.0.2 release](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/whalesong-v1.0.2) and select `Whalesong-Big-Fat-Fish_1.0.2.zip` under **Assets**. For Iveya and Eveline, select `1.1.1.zip` on the [v1.1.1 release page](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases/tag/v1.1.1). Skip the **Source code** archives. Extract the ZIP, back up your presets and import the Chinese-named JSON into Tavo. The optional Less Restricted edition of Eveline is listed separately in [GitHub Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Novel-Presets/releases).
 
 This independent community project is distributed under the [MIT License](LICENSE).
